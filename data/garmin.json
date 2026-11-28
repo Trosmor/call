@@ -1,19 +1,19 @@
 {
-  "syncedAt": "2026-11-28T17:58:08.556337+00:00",
+  "syncedAt": "2026-11-28T23:33:19.345051+00:00",
   "days": [
     {
       "date": "2026-11-28",
-      "steps": 11694,
-      "activeCalories": 557.0,
-      "totalCalories": 2337.0,
+      "steps": 14028,
+      "activeCalories": 859.0,
+      "totalCalories": 3023.0,
       "restingHeartRate": 66,
       "sleepHours": 8.7,
       "sleepScore": null,
       "hrvLastNightAvg": 24,
       "hrvStatus": "BALANCED",
-      "avgStressLevel": 33,
+      "avgStressLevel": 39,
       "bodyBatteryHigh": 52,
-      "bodyBatteryLow": 9,
+      "bodyBatteryLow": 6,
       "weightKg": null,
       "activities": []
     },
